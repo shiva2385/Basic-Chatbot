@@ -1,0 +1,31 @@
+# Basic Rule-Based Chatbot
+
+def chatbot(message):
+    message = message.lower()
+
+    if message == "hello" or message == "hi":
+        return "Hi! How can I help you?"
+
+    elif message == "how are you":
+        return "I'm fine, thanks!"
+
+    elif message == "what is your name":
+        return "I'm a simple chatbot."
+
+    elif message == "bye":
+        return "Goodbye! Have a nice day!"
+
+    else:
+        return "Sorry, I don't understand that."
+
+print("===== BASIC CHATBOT =====")
+print("Type 'bye' to exit.")
+
+while True:
+    user_input = input("\nYou: ")
+
+    reply = chatbot(user_input)
+    print("Bot:", reply)
+
+    if user_input.lower() == "bye":
+        break
